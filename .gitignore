@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.map.json
+*.csv
+*.egg-info/
+dist/
+build/
